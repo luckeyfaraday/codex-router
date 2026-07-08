@@ -1,0 +1,20 @@
+# codex-router
+
+> codex-router is a Claude Code plugin that lets a Claude agent delegate heavy-duty,
+> well-specified coding tasks (large refactors, bulk migrations, mass test fixes,
+> boilerplate generation) to OpenAI Codex (GPT-5.5) running non-interactively in the
+> background. Claude writes a self-contained brief, launches `codex exec` sandboxed with
+> logging, then reviews the resulting diff, runs the verification checks, and either fixes
+> gaps itself or resumes the same Codex session with corrections. Summary: Claude thinks,
+> Codex grinds, Claude checks.
+
+Install inside Claude Code:
+`/plugin marketplace add luckeyfaraday/codex-router` then `/plugin install codex-router`.
+Requires the OpenAI Codex CLI (`npm install -g @openai/codex`, `codex login`).
+
+## Docs
+
+- [README](https://github.com/luckeyfaraday/codex-router/blob/main/README.md): features, installation, usage, configuration, FAQ
+- [SKILL.md](https://github.com/luckeyfaraday/codex-router/blob/main/skills/codex/SKILL.md): the exact delegation protocol the Claude agent follows
+- [run-codex.sh](https://github.com/luckeyfaraday/codex-router/blob/main/skills/codex/scripts/run-codex.sh): wrapper around `codex exec` with safe defaults and resumable, auditable runs
+- [CHANGELOG](https://github.com/luckeyfaraday/codex-router/blob/main/CHANGELOG.md): release history

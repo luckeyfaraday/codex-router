@@ -1,0 +1,13 @@
+{
+  "name": "codex-router",
+  "owner": {
+    "name": "luckeyfaraday"
+  },
+  "plugins": [
+    {
+      "name": "codex-router",
+      "source": "./",
+      "description": "Route heavy-duty coding tasks from Claude Code to OpenAI Codex (GPT-5.5) as a supervised background worker."
+    }
+  ]
+}
