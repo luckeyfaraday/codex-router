@@ -1,4 +1,4 @@
-# codex-router — route heavy Claude Code tasks to OpenAI Codex (GPT-5.5)
+# codex-router — route heavy Claude Code (Fable 5) tasks to OpenAI Codex (GPT-5.5)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-d97757.svg)](https://claude.com/claude-code)
