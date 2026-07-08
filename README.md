@@ -16,20 +16,7 @@ spec. codex-router turns Claude Code and Codex into a two-agent team with one wo
 
 > **Claude thinks. Codex grinds. Claude checks.**
 
-<!-- INFOGRAPHIC SLOT: replace the ASCII diagram below with docs/assets/how-it-works.png
-     e.g. ![How codex-router works: Claude Code briefs, Codex GPT-5.5 executes, Claude reviews and verifies](docs/assets/how-it-works.png) -->
-
-```
-you ──/codex──▶ Claude Code (Fable 5)          Codex CLI (GPT-5.5)
-                    │ writes self-contained brief   │
-                    ├──────── codex exec ──────────▶│ works sandboxed,
-                    │  (background, logged,         │ in the background
-                    │   resumable session)          │
-                    │◀──── diff + final report ─────┤
-                    │ reviews diff, runs tests,
-                    │ fixes gaps or resumes Codex
-you ◀── verified ───┘
-```
+![How codex-router works: Claude Code briefs, Codex GPT-5.5 executes in the background, and Claude reviews and verifies the result](docs/assets/how-it-works.png)
 
 ## Table of contents
 

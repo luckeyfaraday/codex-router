@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">codex-router workflow diagram</title>
+  <desc id="desc">codex-router routes a /codex request through Claude Code, run-codex.sh, Codex GPT-5.5, and back through Claude review to a verified result.</desc>
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#141413" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowOrange" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto">
+      <path d="M2,2 L14,8 L2,14 Z" fill="#d97757"/>
+    </marker>
+    <marker id="arrowDark" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto">
+      <path d="M2,2 L14,8 L2,14 Z" fill="#141413"/>
+    </marker>
+    <style>
+      .bg { fill: #faf9f5; }
+      .ink { fill: #141413; }
+      .muted { fill: #5f5d56; }
+      .hairline { stroke: #d7d4c9; }
+      .panel { fill: #fffefa; stroke: #e8e6dc; stroke-width: 2; }
+      .small-panel { fill: #faf9f5; stroke: #e8e6dc; stroke-width: 2; }
+      .headline { font-family: Poppins, Arial, sans-serif; font-size: 54px; font-weight: 700; font-style: normal; letter-spacing: 0; }
+      .dek { font-family: Lora, Georgia, serif; font-size: 25px; font-weight: 400; font-style: normal; letter-spacing: 0; }
+      .stage-num { font-family: Poppins, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #faf9f5; }
+      .stage-title { font-family: Poppins, Arial, sans-serif; font-size: 25px; font-weight: 700; letter-spacing: 0; fill: #141413; }
+      .stage-body { font-family: Lora, Georgia, serif; font-size: 18px; font-weight: 400; letter-spacing: 0; fill: #5f5d56; }
+      .tag { font-family: Poppins, Arial, sans-serif; font-size: 17px; font-weight: 600; letter-spacing: 0; fill: #141413; }
+      .tiny { font-family: Poppins, Arial, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0; fill: #5f5d56; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 17px; font-weight: 700; fill: #141413; }
+      .icon { fill: none; stroke: #141413; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-soft { fill: none; stroke: #5f5d56; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1600" height="900"/>
+  <path d="M0 132 C240 95 350 155 550 116 C820 62 994 129 1215 90 C1375 62 1490 72 1600 105 L1600 0 L0 0 Z" fill="#e8e6dc" opacity="0.56"/>
+  <path d="M0 844 C226 802 386 872 602 826 C822 779 962 842 1168 806 C1346 775 1488 796 1600 836 L1600 900 L0 900 Z" fill="#e8e6dc" opacity="0.48"/>
+
+  <text x="90" y="116" class="headline ink" style="font-family:Poppins,Arial,sans-serif;font-size:54px;font-weight:700;font-style:normal;letter-spacing:0">codex-router: Claude briefs, Codex builds, Claude verifies</text>
+  <text x="92" y="160" class="dek muted" style="font-family:Lora,Georgia,serif;font-size:25px;font-weight:400;font-style:normal;letter-spacing:0">A supervised route for heavy coding work: one request, a background GPT-5.5 worker, and a reviewed result.</text>
+
+  <g transform="translate(76 242)">
+    <path d="M198 146 H283" stroke="#d97757" stroke-width="5" marker-end="url(#arrowOrange)"/>
+    <path d="M438 146 H523" stroke="#d97757" stroke-width="5" marker-end="url(#arrowOrange)"/>
+    <path d="M678 146 H763" stroke="#d97757" stroke-width="5" marker-end="url(#arrowOrange)"/>
+    <path d="M918 146 H1003" stroke="#d97757" stroke-width="5" marker-end="url(#arrowOrange)"/>
+    <path d="M1158 146 H1243" stroke="#d97757" stroke-width="5" marker-end="url(#arrowOrange)"/>
+
+    <g filter="url(#softShadow)">
+      <rect class="panel" x="0" y="0" width="198" height="292" rx="18"/>
+      <rect class="panel" x="240" y="0" width="198" height="292" rx="18"/>
+      <rect class="panel" x="480" y="0" width="198" height="292" rx="18"/>
+      <rect class="panel" x="720" y="0" width="198" height="292" rx="18"/>
+      <rect class="panel" x="960" y="0" width="198" height="292" rx="18"/>
+      <rect x="1240" y="50" width="202" height="192" rx="24" fill="#141413"/>
+    </g>
+
+    <g transform="translate(28 30)">
+      <circle cx="22" cy="22" r="22" fill="#d97757"/>
+      <text x="22" y="29" text-anchor="middle" class="stage-num">1</text>
+      <circle cx="98" cy="76" r="29" fill="#e8e6dc"/>
+      <path class="icon" d="M98 56 v38 M79 75 h38"/>
+      <rect x="46" y="130" width="104" height="34" rx="17" fill="#faf9f5" stroke="#d97757" stroke-width="3"/>
+      <text x="98" y="153" text-anchor="middle" class="mono">/codex</text>
+      <text x="0" y="207" class="stage-title">User asks</text>
+      <text x="0" y="237" class="stage-title">/codex</text>
+    </g>
+
+    <g transform="translate(268 30)">
+      <circle cx="22" cy="22" r="22" fill="#6a9bcc"/>
+      <text x="22" y="29" text-anchor="middle" class="stage-num">2</text>
+      <rect x="55" y="46" width="86" height="104" rx="12" fill="#faf9f5" stroke="#141413" stroke-width="4"/>
+      <path class="icon-soft" d="M73 75 h50 M73 99 h50 M73 123 h34"/>
+      <circle cx="141" cy="148" r="16" fill="#6a9bcc"/>
+      <path d="M133 148 l6 7 l13 -17" fill="none" stroke="#faf9f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="207" class="stage-title">Claude Code</text>
+      <text x="0" y="237" class="stage-title">writes brief</text>
+    </g>
+
+    <g transform="translate(508 30)">
+      <circle cx="22" cy="22" r="22" fill="#788c5d"/>
+      <text x="22" y="29" text-anchor="middle" class="stage-num">3</text>
+      <rect x="42" y="54" width="112" height="86" rx="12" fill="#141413"/>
+      <circle cx="62" cy="72" r="4" fill="#d97757"/>
+      <circle cx="78" cy="72" r="4" fill="#e8e6dc"/>
+      <circle cx="94" cy="72" r="4" fill="#788c5d"/>
+      <path d="M62 98 l15 13 l-15 13" fill="none" stroke="#faf9f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M91 124 h35" stroke="#faf9f5" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="207" class="stage-title">run-codex.sh</text>
+      <text x="0" y="237" class="stage-title">launches</text>
+      <text x="0" y="267" class="stage-body">codex exec</text>
+    </g>
+
+    <g transform="translate(748 30)">
+      <circle cx="22" cy="22" r="22" fill="#d97757"/>
+      <text x="22" y="29" text-anchor="middle" class="stage-num">4</text>
+      <circle cx="98" cy="92" r="54" fill="#faf9f5" stroke="#141413" stroke-width="4"/>
+      <path class="icon" d="M66 93 h64 M98 61 v64"/>
+      <path class="icon-soft" d="M75 72 c19 16 27 39 19 66 M121 72 c-19 16-27 39-19 66"/>
+      <text x="0" y="207" class="stage-title">Codex GPT-5.5</text>
+      <text x="0" y="237" class="stage-title">works in</text>
+      <text x="0" y="266" class="stage-title">background</text>
+    </g>
+
+    <g transform="translate(988 30)">
+      <circle cx="22" cy="22" r="22" fill="#6a9bcc"/>
+      <text x="22" y="29" text-anchor="middle" class="stage-num">5</text>
+      <rect x="47" y="52" width="102" height="95" rx="12" fill="#faf9f5" stroke="#141413" stroke-width="4"/>
+      <path class="icon-soft" d="M68 81 h35 M68 105 h58 M68 129 h32"/>
+      <path d="M118 135 l10 10 l22 -30" fill="none" stroke="#788c5d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="207" class="stage-title">Claude reviews</text>
+      <text x="0" y="237" class="stage-title">diff + tests</text>
+    </g>
+
+    <g transform="translate(1268 80)">
+      <circle cx="73" cy="48" r="38" fill="#788c5d"/>
+      <path d="M55 48 l14 15 l29 -35" fill="none" stroke="#faf9f5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="73" y="122" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="700" fill="#faf9f5">Verified</text>
+      <text x="73" y="154" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="700" fill="#faf9f5">result</text>
+    </g>
+  </g>
+
+  <g transform="translate(300 622)">
+    <rect x="0" y="0" width="1000" height="122" rx="22" fill="#fffefa" stroke="#e8e6dc" stroke-width="2" filter="url(#softShadow)"/>
+    <text x="36" y="47" class="tag">Run defaults and artifacts</text>
+    <g transform="translate(36 70)">
+      <rect class="small-panel" x="0" y="0" width="178" height="34" rx="17"/>
+      <circle cx="18" cy="17" r="6" fill="#788c5d"/>
+      <text x="34" y="23" class="tiny">workspace-write</text>
+      <rect class="small-panel" x="202" y="0" width="198" height="34" rx="17"/>
+      <circle cx="220" cy="17" r="6" fill="#d97757"/>
+      <text x="236" y="23" class="tiny">network off by default</text>
+      <rect class="small-panel" x="424" y="0" width="150" height="34" rx="17"/>
+      <text x="499" y="23" text-anchor="middle" class="mono">events.jsonl</text>
+      <rect class="small-panel" x="598" y="0" width="178" height="34" rx="17"/>
+      <text x="687" y="23" text-anchor="middle" class="mono">last_message.txt</text>
+      <rect class="small-panel" x="800" y="0" width="126" height="34" rx="17"/>
+      <text x="863" y="23" text-anchor="middle" class="mono">session_id</text>
+    </g>
+  </g>
+
+  <g transform="translate(92 804)">
+    <path d="M0 0 H1416" class="hairline" stroke-width="2"/>
+    <text x="0" y="42" class="tiny">Background worker runs non-interactively; Claude owns supervision, review, verification, and the final report.</text>
+  </g>
+</svg>
