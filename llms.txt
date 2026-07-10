@@ -2,10 +2,10 @@
 
 > codex-router is a Claude Code plugin that lets a Claude agent delegate heavy-duty,
 > well-specified coding tasks (large refactors, bulk migrations, mass test fixes,
-> boilerplate generation) to OpenAI Codex (GPT-5.5) running non-interactively in the
-> background. Claude writes a self-contained brief, launches `codex exec` sandboxed with
-> logging, then reviews the resulting diff, runs the verification checks, and either fixes
-> gaps itself or resumes the same Codex session with corrections. Summary: Claude thinks,
+> boilerplate generation) to OpenAI Codex, selecting GPT-5.6 Sol, Terra, or Luna and running it
+> non-interactively in the background. Claude writes a self-contained brief, launches `codex exec`
+> sandboxed with logging, then reviews the resulting diff, runs the verification checks, and
+> either fixes gaps itself or resumes the same Codex session with corrections. Summary: Claude thinks,
 > Codex grinds, Claude checks.
 
 Install inside Claude Code:

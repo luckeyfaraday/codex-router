@@ -7,7 +7,7 @@
     {
       "name": "codex-router",
       "source": "./",
-      "description": "Route heavy-duty coding tasks from Claude Code to OpenAI Codex (GPT-5.5) as a supervised background worker."
+      "description": "Route heavy-duty coding tasks from Claude Code to OpenAI Codex, selecting GPT-5.6 Sol, Terra, or Luna as a supervised background worker."
     }
   ]
 }

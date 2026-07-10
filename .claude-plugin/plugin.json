@@ -1,12 +1,12 @@
 {
   "name": "codex-router",
-  "description": "Route heavy-duty coding tasks from your Claude Code agent to OpenAI Codex (GPT-5.5) running as a supervised background worker — Claude briefs, delegates, reviews, and verifies.",
-  "version": "0.1.0",
+  "description": "Route heavy-duty coding tasks from your Claude Code agent to OpenAI Codex, choosing GPT-5.6 Sol, Terra, or Luna as a supervised background worker — Claude briefs, delegates, reviews, and verifies.",
+  "version": "0.2.0",
   "author": {
     "name": "luckeyfaraday"
   },
   "homepage": "https://github.com/luckeyfaraday/codex-router",
   "repository": "https://github.com/luckeyfaraday/codex-router",
   "license": "MIT",
-  "keywords": ["claude-code", "codex", "gpt-5.5", "delegation", "orchestration", "multi-agent"]
+  "keywords": ["claude-code", "codex", "gpt-5.6", "gpt-5.6-sol", "gpt-5.6-terra", "gpt-5.6-luna", "delegation", "orchestration", "multi-agent"]
 }

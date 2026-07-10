@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
-# run-codex.sh — launch a non-interactive Codex (GPT-5.5) run with logging and resume support.
+# run-codex.sh — launch a non-interactive Codex run with logging and resume support.
+#
+# GPT-5.6 model IDs: gpt-5.6-sol (most capable), gpt-5.6-terra (balanced,
+# default), and gpt-5.6-luna (fastest/lowest cost). Any model ID accepted by
+# the installed Codex CLI may be passed with -m or CODEX_ROUTER_MODEL.
 #
 # Usage:
 #   run-codex.sh [-C dir] [-m model] [-e effort] [-s sandbox] [--network]
@@ -10,7 +14,7 @@
 #   prompt.md  events.jsonl  last_message.txt  stderr.log  session_id
 set -euo pipefail
 
-MODEL="${CODEX_ROUTER_MODEL:-gpt-5.5}"
+MODEL="${CODEX_ROUTER_MODEL:-gpt-5.6-terra}"
 EFFORT="${CODEX_ROUTER_EFFORT:-high}"
 SANDBOX="${CODEX_ROUTER_SANDBOX:-workspace-write}"
 WORKDIR="$PWD"

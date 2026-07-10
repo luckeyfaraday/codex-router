@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
   <title id="title">codex-router workflow diagram</title>
-  <desc id="desc">codex-router routes a /codex request through Claude Code, run-codex.sh, Codex GPT-5.5, and back through Claude review to a verified result.</desc>
+  <desc id="desc">codex-router routes a /codex request through Claude Code, run-codex.sh, a GPT-5.6 Codex worker, and back through Claude review to a verified result.</desc>
   <defs>
     <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
       <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#141413" flood-opacity="0.10"/>
@@ -36,7 +36,7 @@
   <path d="M0 844 C226 802 386 872 602 826 C822 779 962 842 1168 806 C1346 775 1488 796 1600 836 L1600 900 L0 900 Z" fill="#e8e6dc" opacity="0.48"/>
 
   <text x="90" y="116" class="headline ink" style="font-family:Poppins,Arial,sans-serif;font-size:54px;font-weight:700;font-style:normal;letter-spacing:0">codex-router: Claude briefs, Codex builds, Claude verifies</text>
-  <text x="92" y="160" class="dek muted" style="font-family:Lora,Georgia,serif;font-size:25px;font-weight:400;font-style:normal;letter-spacing:0">A supervised route for heavy coding work: one request, a background GPT-5.5 worker, and a reviewed result.</text>
+  <text x="92" y="160" class="dek muted" style="font-family:Lora,Georgia,serif;font-size:25px;font-weight:400;font-style:normal;letter-spacing:0">A supervised route for heavy coding work: one request, a background GPT-5.6 worker, and a reviewed result.</text>
 
   <g transform="translate(76 242)">
     <path d="M198 146 H283" stroke="#d97757" stroke-width="5" marker-end="url(#arrowOrange)"/>
@@ -96,7 +96,7 @@
       <circle cx="98" cy="92" r="54" fill="#faf9f5" stroke="#141413" stroke-width="4"/>
       <path class="icon" d="M66 93 h64 M98 61 v64"/>
       <path class="icon-soft" d="M75 72 c19 16 27 39 19 66 M121 72 c-19 16-27 39-19 66"/>
-      <text x="0" y="207" class="stage-title">Codex GPT-5.5</text>
+      <text x="0" y="207" class="stage-title">Codex GPT-5.6</text>
       <text x="0" y="237" class="stage-title">works in</text>
       <text x="0" y="266" class="stage-title">background</text>
     </g>
